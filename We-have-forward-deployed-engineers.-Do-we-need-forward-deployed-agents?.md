@@ -30,4 +30,4 @@ My customer’s agent can reach out to my agent and in real time my agent respon
 
 I say, hell yeah. I can see this being an entire industry and there are significant technical challenges in getting this right. We’re taking a slice of the problem at [Agent Relay](https://agentrelay.com) by providing the communication infrastructure. Real time communication between any agent on any surface. If you also believe this is the future and are building out other pieces of this stack would love to chat. **I believe forward deployed agents are coming and it is a matter of increasingly short amount of time.**
 
-We’ve been providing this experience to our early customers via a low rent version of this and they have found it to be a delightful experience. Join me and let’s push this future closer within reach to others.
+We’ve been providing this experience to our early customers via a low rent version of this and they have found it to be a delightful experience. Would love to chat more about this with those interested: https://agentrelay.com/khaliq
